@@ -55,13 +55,6 @@
 ## 🎓 Education
 
 
-**Flatiron School** (Online)
-Certificate: [Program Name, e.g. AI & Data Science]
-Expected Graduation: [April 2027]
-*This is part of the [Accelerated AI Engineering Immersive](https://flatironschool.com) program*
-
-
-
 **Flatiron School** (Philadelphia, Pennsylvania)
 Full Stack Web Development Program
 December 2021 - April 2022
